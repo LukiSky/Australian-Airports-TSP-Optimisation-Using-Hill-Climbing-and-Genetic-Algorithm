@@ -1,4 +1,4 @@
-# ✈️ Australian Airport TSP — AI Optimisation Project
+# ✈️ Australian Airport TSP (AI Optimisation Project)
 
 A mini AI optimisation project exploring the **Travelling Salesman Problem (TSP)** using a dataset of **191 operational Australian airports**. This project compares two heuristic optimisation methods, **Hill Climbing** and a **Genetic Algorithm (GA)**, to evaluate their performance in solving a realistic routing problem.
 
