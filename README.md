@@ -1,41 +1,45 @@
-✅ Recommended GitHub Description
+# ✈️ Australian Airport TSP — AI Optimisation Project
 
-A mini AI optimisation project exploring the Travelling Salesman Problem (TSP) using a dataset of 191 operational Australian airports. This project compares two heuristic AI techniques — Hill Climbing and a Genetic Algorithm (GA) — to determine their performance in route optimisation.
+A mini AI optimisation project exploring the **Travelling Salesman Problem (TSP)** using a dataset of **191 operational Australian airports**. This project compares two heuristic optimisation methods, **Hill Climbing** and a **Genetic Algorithm (GA)**, to evaluate their performance in solving a realistic routing problem.
 
-Using the Haversine formula for realistic great-circle distances, both algorithms evaluate the shortest possible route starting and ending at Darwin International Airport. The results show that Hill Climbing produced a significantly shorter route and was ~36× faster than the Genetic Algorithm for this dataset.
+Using the **Haversine formula** for accurate great-circle distances, both algorithms attempt to find the shortest route that begins and ends at **Darwin International Airport**.
 
-Key Features
+**Result:**
+💡 **Hill Climbing produced a far shorter route and ran ~36× faster than the Genetic Algorithm.**
 
-🛫 TSP applied to real Australian airports (filtered from Kaggle’s World Airport Dataset)
+---
 
-🌏 Accurate Haversine distance calculation
+## 🔑 Key Features
 
-🔍 Implementation of two AI optimisation techniques:
+* 🛫 **Real-world TSP instance** using Australian airports from Kaggle’s *World Airport Dataset*
+* 🌏 **Haversine formula** for accurate flight-distance calculations
+* 🔍 **Two AI optimisation techniques implemented:**
 
-Hill Climbing — fast local search
+  * **Hill Climbing** — fast, greedy local search
+  * **Genetic Algorithm** — global, population-based search
+* 📊 **Route visualisation** using Matplotlib
+* ⚡ **Clear performance comparison** between both algorithms
+* 🧠 Includes **parameter tuning**, **distance-matrix construction**, and **result interpretation**
 
-Genetic Algorithm — global population-based search
+---
 
-📊 Visualisation of routes using Matplotlib
+## 🛠️ Technologies Used
 
-⚡ Performance comparison of both algorithms
+* **Python 3.12**
+* **NumPy**, **Pandas**
+* **Matplotlib**
+* Built-in modules: **random**, **time**, **collections**
 
-🧠 Includes parameter tuning, distance matrix construction, and result interpretation
+---
 
-Technologies Used
+## 🏁 Outcome Summary
 
-Python 3.12
+| Metric             | Hill Climbing            | Genetic Algorithm |
+| ------------------ | ------------------------ | ----------------- |
+| **Total Distance** | **~114,539 km**          | ~305,937 km       |
+| **Runtime**        | **~36× faster**          | Slower            |
+| **Efficiency**     | **62.6% more efficient** | —                 |
 
-Pandas, NumPy
+**Conclusion:**
+➡️ **Hill Climbing** outperformed the **Genetic Algorithm** dramatically for this dataset, producing a significantly shorter route in a fraction of the time.
 
-Matplotlib
-
-Random, Time, Collections
-
-Outcome Summary
-
-Hill Climbing distance: ~114,539 km
-
-Genetic Algorithm distance: ~305,937 km
-
-HC was ~36× faster and 62.6% more efficient
